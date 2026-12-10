@@ -19,6 +19,7 @@ and also a plain Markdown repo readable on GitHub. `CLAUDE.md` is the entry poin
 - [00-Start-Here](00-Start-Here.md) — map of content
 - [timeline](timeline.md) — what happened, when (May → Sep 2026)
 - [troubleshooting](troubleshooting.md) — symptom → fix
+- [docs/papers](docs/papers/README.md) — related papers and projects, a reading list
 
 ## Layout
 
